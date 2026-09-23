@@ -245,28 +245,23 @@ img { display: block; max-width: 100%; height: auto; }
 .term__req::before { content: "> "; color: var(--text-sub); }
 .term__jp { font-family: var(--jp-gothic); font-size: 15px; }
 
-/* ---------- 06 参加する（唯一の反転：ライムの面） ---------- */
-.join { background: var(--lime); color: var(--on-lime); }
-.section + .join { border-top: none; }
-.join .eyebrow__no { color: var(--on-lime); }
-.join .eyebrow__no::before, .join .eyebrow__label { color: var(--on-lime-sub); }
-.join .lead { color: var(--on-lime); }
+/* ---------- 06 参加する（墨の面のまま、日付とボタンだけをライムで強調） ---------- */
+.join { background: var(--bg-deep); }
 .join__box { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(40px, 6vw, 96px); align-items: end; margin-top: clamp(40px, 5vw, 64px); }
 .join__facts { display: grid; gap: clamp(18px, 2.2vw, 28px); margin: 0; }
 .join__fact { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 16px; align-items: baseline; margin: 0; }
-.join__fk { font-family: var(--mono); font-weight: 500; font-size: 12px; color: var(--on-lime-sub); letter-spacing: 0.06em; margin: 0; }
-.join__fv { font-family: var(--jp-gothic); font-weight: 600; font-size: 17px; line-height: 1.7; margin: 0; }
-.join__fv--date { font-family: var(--latin-face), var(--jp-gothic); font-weight: 800; font-size: clamp(30px, 3.6vw, 48px); letter-spacing: -0.03em; line-height: 1.1; }
-.join__fv--date small { display: block; font-family: var(--jp-gothic); font-weight: 600; font-size: 15px; letter-spacing: 0; margin-top: 8px; color: var(--on-lime-sub); }
+.join__fk { font-family: var(--mono); font-weight: 500; font-size: 12px; color: var(--lime); letter-spacing: 0.06em; margin: 0; }
+.join__fv { font-family: var(--jp-gothic); font-weight: 500; font-size: 17px; line-height: 1.7; margin: 0; color: var(--text); }
+.join__fv--date { font-family: var(--latin-face), var(--jp-gothic); font-weight: 800; font-size: clamp(30px, 3.6vw, 48px); letter-spacing: -0.03em; line-height: 1.1; color: var(--lime); }
+.join__fv--date small { display: block; font-family: var(--jp-gothic); font-weight: 500; font-size: 15px; letter-spacing: 0; margin-top: 8px; color: var(--text-sub); }
 .join__actions { display: grid; gap: 14px; }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font-family: var(--jp-gothic); font-weight: 800; border-radius: 2px; padding: 20px 30px; letter-spacing: 0.02em; transition: transform .12s, background .2s, color .2s; }
 .btn:hover { transform: translateY(-1px); }
-.btn--primary { background: var(--on-lime); color: var(--lime); font-size: 17px; }
+.btn--primary { background: var(--lime); color: var(--on-lime); font-size: 17px; box-shadow: 0 0 0 0 var(--lime-soft), 0 20px 50px -20px rgba(232,255,58,.35); }
 .btn--primary::before { content: "▸ "; font-family: var(--mono); }
-.btn--primary:hover { background: #000; }
-.join .btn:focus-visible { outline-color: var(--on-lime); }
-.join__note { font-family: var(--mono); font-size: 12px; color: var(--on-lime-sub); line-height: 1.9; margin: 0; }
-.join__note::before { content: "// "; }
+.btn--primary:hover { background: var(--lime-deep); }
+.join__note { font-family: var(--mono); font-size: 12px; color: var(--text-sub); line-height: 1.9; margin: 0; }
+.join__note::before { content: "// "; color: var(--text-dim); }
 
 /* ---------- フッター（VS Code 下端のステータスバー風） ---------- */
 .foot { position: relative; overflow: hidden; padding-block: clamp(56px, 8vw, 96px) 0; }
