@@ -18,8 +18,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
 <!-- 和文組版の基本CSS → ブランド／レイアウトCSS の順で読む -->
-<link rel="stylesheet" href="wabun-typography.css?v=5" />
-<link rel="stylesheet" href="styles.css?v=5" />
+<link rel="stylesheet" href="wabun-typography.css?v=6" />
+<link rel="stylesheet" href="styles.css?v=6" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -71,8 +71,9 @@
 <!-- ============ ヒーロー ============ -->
 <header class="hero" id="top">
   <div class="hero__bg">
-    <img src="assets/images/hero-ax-lab.jpg" alt="" aria-hidden="true" />
+    <img src="assets/images/hero-v2.webp" srcset="assets/images/hero-v2-1000.webp 1000w, assets/images/hero-v2.webp 2000w" sizes="100vw" width="2000" height="857" alt="" aria-hidden="true" fetchpriority="high" />
   </div>
+  <div class="hero__ghost" aria-hidden="true">AX</div>
   <div class="wrap hero__inner">
     <p class="hero__formula">AI × Transformation = AX<span class="cursor"></span></p>
     <h1 class="hero__title">
@@ -86,7 +87,7 @@
     <p class="lead hero__sub lead--sub">
       AIを学ぶ場ではありません。AIで、自分と組織と地域を変えていく人が、月に一度ここに集まる。学びと、実験の場です。
     </p>
-    <div class="hero__state"><b>vol.04 募集中</b>｜2026.10.13(火) 18:00–20:00 ＠SENTAN</div>
+    <div class="hero__state"><b>vol.04 募集中</b><span>2026.10.13(火) 18:00–20:00 ＠SENTAN</span><a href="#join">→ 申し込む</a></div>
   </div>
 </header>
 
@@ -98,13 +99,21 @@
     <p class="lead measure">
       目的は <span class="em">AX</span>——Transformation。ここで学んだことで、自分を、組織を、地域を変えていく。ツールの使い方を覚える勉強会ではなく、変化を起こすための実験室です。
     </p>
+    <div class="diff" aria-label="AIからAXへ、目的の書き換え">
+      <div class="diff__bar"><b>purpose.md</b><span>@@ -1 +1 @@</span></div>
+      <div class="diff__body">
+        <p class="diff__line diff__line--ctx"><span class="diff__sign">&nbsp;</span><span class="diff__txt">月に一度、SENTANに集まって、</span></p>
+        <p class="diff__line diff__line--del"><span class="diff__sign">-</span><span class="diff__txt">AIを、使えるようになる。</span></p>
+        <p class="diff__line diff__line--add"><span class="diff__sign">+</span><span class="diff__txt">AIで、自分と組織と地域を変える。</span></p>
+      </div>
+    </div>
     <div class="why__defs">
-      <div class="def">
+      <div class="def def--ai">
         <p class="def__k">AI</p>
         <h3 class="def__t">道具に、すぎない。</h3>
         <p class="def__d">使えること自体には、価値を置きません。速く打てる、きれいに出せる——それはスタート地点。</p>
       </div>
-      <div class="def">
+      <div class="def def--ax">
         <p class="def__k">AX</p>
         <h3 class="def__t">変えることが、目的。</h3>
         <p class="def__d">自分の仕事、組織のやり方、地域の景色。手の届くところから、実際に動かす。そこまでやって、はじめてAX。</p>
@@ -123,11 +132,13 @@
     </p>
     <div class="learn__grid">
       <div class="learn__col">
+        <img class="learn__icon" src="assets/images/icons/prompt.webp" width="320" height="320" alt="" loading="lazy" />
         <p class="learn__role">01</p>
         <h3 class="learn__t">コードを書ける、<br />あなたへ。</h3>
         <p class="learn__d">非エンジニアの発想と現場の困りごとが、あなたの技術に新しい使い道をくれます。「作れる」を、「変えた」に変える仲間がここにいます。</p>
       </div>
       <div class="learn__col learn__col--accent">
+        <img class="learn__icon" src="assets/images/icons/pencil-bubble.webp" width="320" height="320" alt="" loading="lazy" />
         <p class="learn__role">02</p>
         <h3 class="learn__t">コードを書かない、<br />あなたへ。</h3>
         <p class="learn__d">いまは初心者でも大丈夫。必要なのは「何かを変えたい」という思いだけ。AIは、その思いと現場をつなぐ道具として、ここで一緒に覚えます。</p>
@@ -144,32 +155,30 @@
     <h2 class="section-title">ここで起きる、3つのこと。</h2>
     <div class="things">
       <div class="thing">
-        <div class="thing__no">1</div>
-        <div>
-          <h3 class="thing__t">学び合いの空間。</h3>
-          <p class="thing__d">エンジニア・非エンジニア関係なく、みんなで学び合う。やってみたこと、つまずいたこと、見つけたこと。ナレッジは全部シェアする。</p>
-        </div>
+        <img class="thing__icon" src="assets/images/icons/learn-together.webp" width="320" height="320" alt="" loading="lazy" />
+        <p class="thing__no">01</p>
+        <h3 class="thing__t">学び合いの空間。</h3>
+        <p class="thing__d">エンジニア・非エンジニア関係なく、みんなで学び合う。やってみたこと、つまずいたこと、見つけたこと。ナレッジは全部シェアする。</p>
       </div>
       <div class="thing">
-        <div class="thing__no">2</div>
-        <div>
-          <h3 class="thing__t">目的は、AX。</h3>
-          <p class="thing__d">AIを使えることがゴールではありません。ここで学んだことを、自分・組織・地域の変化に還していく。使うから、変えるへ。</p>
-        </div>
+        <img class="thing__icon" src="assets/images/icons/transform.webp" width="320" height="320" alt="" loading="lazy" />
+        <p class="thing__no">02</p>
+        <h3 class="thing__t">目的は、AX。</h3>
+        <p class="thing__d">AIを使えることがゴールではありません。ここで学んだことを、自分・組織・地域の変化に還していく。使うから、変えるへ。</p>
       </div>
       <div class="thing">
-        <div class="thing__no">3</div>
-        <div>
-          <h3 class="thing__t">必要なのは、思いとAI。</h3>
-          <p class="thing__d">いまは初心者でも大丈夫。必要なのは「変えたい」という思いと、その思いへの初期投資。あとは、手を動かすだけ。</p>
-        </div>
+        <img class="thing__icon" src="assets/images/icons/spark-cursor.webp" width="320" height="320" alt="" loading="lazy" />
+        <p class="thing__no">03</p>
+        <h3 class="thing__t">必要なのは、思いとAI。</h3>
+        <p class="thing__d">いまは初心者でも大丈夫。必要なのは「変えたい」という思いと、その思いへの初期投資。あとは、手を動かすだけ。</p>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ============ 04 アーカイブ（git log 風・継続の証） ============ -->
-<section class="section" id="archive">
+<section class="section archive" id="archive">
+  <div class="archive__bg" aria-hidden="true"><img src="assets/images/band-contour.webp" width="1600" height="533" alt="" loading="lazy" /></div>
   <div class="wrap">
     <div class="eyebrow"><span class="eyebrow__no">04</span><span class="eyebrow__label">アーカイブ</span></div>
     <h2 class="section-title">続けるほど、<br />たまっていく。</h2>
@@ -183,7 +192,7 @@
           <p class="log__meta"><span class="log__no">vol.01</span><span class="log__hash">a1b2c3d</span><span>2026.06.10 WED</span><span>ものづくり創造拠点 SENTAN</span></p>
           <h3 class="log__t">はじまりの回——AIではなく、AXへ。</h3>
           <p class="log__d">約15名が参加。まず全員でコーディングAIの基礎を学び、後半の60分は開発体験——その場で一人ひとりが何かを作りました。生まれたのは個人用のLP、業務改善ツール、趣味を支えるアプリ。見事にバラバラで、どれも「変えたい」から始まっています。</p>
-          <div class="log__media"><img src="assets/images/event-arrival.jpg" alt="vol.01 の様子" /></div>
+          <div class="log__media"><img src="assets/images/event-arrival.jpg" width="1200" height="675" alt="vol.01 の様子" loading="lazy" /></div>
           <p class="log__link"><a href="https://note.com/yawaraishi/n/n40cc7c7c6687" target="_blank" rel="noopener">→ 当日のレポート記事を読む（note）</a></p>
           <div class="log__tags"><span class="tag">初回</span><span class="tag">コーディングAI</span><span class="tag">開発体験</span></div>
         </div>
@@ -207,7 +216,7 @@
           <div class="log__tags"><span class="tag">成果発表</span><span class="tag">開発体験</span></div>
         </div>
       </article>
-      <article class="log__entry">
+      <article class="log__entry log__entry--open">
         <div class="log__node log__node--open"></div>
         <div class="log__body">
           <p class="log__meta"><span class="log__no">vol.04</span><span class="log__hash">募集中</span><span>2026.10.13 TUE 18:00–20:00</span><span>ものづくり創造拠点 SENTAN</span></p>
@@ -249,12 +258,12 @@
     <h2 class="section-title">次の回で、会いましょう。</h2>
     <p class="lead measure">見学だけでも歓迎します。参加費は、無料です。</p>
     <div class="join__box">
-      <div class="join__facts">
-        <div class="join__fact"><span class="join__fk">date</span><span class="join__fv">次回 vol.04 ＝ <span class="mono">2026.10.13(火) 18:00–20:00</span>（以降も月1回）</span></div>
-        <div class="join__fact"><span class="join__fk">place</span><span class="join__fv">ものづくり創造拠点 SENTAN（愛知県豊田市）</span></div>
-        <div class="join__fact"><span class="join__fk">fee</span><span class="join__fv">無料（見学可）</span></div>
-        <div class="join__fact"><span class="join__fk">who</span><span class="join__fv">コードの有無は問いません。豊田で、何かを始めたい人。</span></div>
-      </div>
+      <dl class="join__facts">
+        <div class="join__fact"><dt class="join__fk">date</dt><dd class="join__fv join__fv--date">2026.10.13 <span class="nowrap">TUE 18:00–20:00</span><small>次回 vol.04。以降も月1回、続けます。</small></dd></div>
+        <div class="join__fact"><dt class="join__fk">place</dt><dd class="join__fv">ものづくり創造拠点 SENTAN（愛知県豊田市）</dd></div>
+        <div class="join__fact"><dt class="join__fk">fee</dt><dd class="join__fv">無料（見学だけでもOK）</dd></div>
+        <div class="join__fact"><dt class="join__fk">who</dt><dd class="join__fv">コードの有無は問いません。豊田で、何かを始めたい人。</dd></div>
+      </dl>
       <div class="join__actions">
         <a class="btn btn--primary" href="https://forms.gle/8t5jSN77sKGBVAdP7" target="_blank" rel="noopener"><span>vol.04 に申し込む・見学する</span></a>
         <p class="join__note">Googleフォームで受付中（所要1分）。見学だけ・質問だけでも歓迎です。</p>
@@ -265,6 +274,7 @@
 
 <!-- ============ フッター（ステータスバー） ============ -->
 <footer class="foot">
+  <div class="foot__bg" aria-hidden="true"><img src="assets/images/band-contour.webp" width="1600" height="533" alt="" loading="lazy" /></div>
   <div class="wrap">
     <div class="foot__top">
       <div>
@@ -285,7 +295,7 @@
     <span class="statusbar__seg"><span class="dotg"></span>活動中</span>
     <span class="statusbar__spacer"></span>
     <span class="statusbar__seg">豊田 / SENTAN</span>
-    <span class="statusbar__seg">updated 2026.09.22</span>
+    <span class="statusbar__seg">updated 2026.09.23</span>
     <span class="statusbar__seg">© 2026</span>
   </div>
 </footer>
