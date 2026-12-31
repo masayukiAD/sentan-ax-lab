@@ -3,300 +3,207 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>SENTAN AX LAB（豊田市AX勉強会）／ 豊田を、AIで、もっと面白く。</title>
-<meta name="description" content="AIではなく、AX。愛知県豊田市「ものづくり創造拠点SENTAN」で月1回開催する生成AI勉強会（通称：豊田市AX勉強会）。AIで自分・組織・地域を変えていく人が集まる、学びと実験のコミュニティ。エンジニアも、コードを書かない人も。見学歓迎・参加費無料。" />
+<title>SENTAN AXラボ（豊田市AX勉強会）｜豊田を、AIで、もっと面白く。</title>
+<meta name="description" content="豊田で生成AIを使って、自分の仕事やまちに役立つものを作るコミュニティ「SENTAN AXラボ」（豊田市AX勉強会）。エンジニアではない人も、Webサイトや業務ツールを作っています。2027年1月14日は、豊田市 生成AI新年会を開きます。" />
 <meta name="author" content="石川真之" />
+<meta name="theme-color" content="#0E0E10" />
 <link rel="canonical" href="https://ax-lab.masayukiishikawa.com/" />
-<meta property="og:title" content="SENTAN AX LAB（豊田市AX勉強会）／ 豊田を、AIで、もっと面白く。" />
-<meta property="og:description" content="AIではなく、AX。豊田市で月1回開催する生成AI勉強会。AIで変わる人が集まる学びと実験のコミュニティ。見学歓迎・参加費無料。" />
+<meta property="og:title" content="SENTAN AXラボ（豊田市AX勉強会）｜豊田を、AIで、もっと面白く。" />
+<meta property="og:description" content="豊田で生成AIを使って、自分の仕事やまちに役立つものを作るコミュニティ「SENTAN AXラボ」（豊田市AX勉強会）。エンジニアではない人も、Webサイトや業務ツールを作っています。2027年1月14日は、豊田市 生成AI新年会を開きます。" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://ax-lab.masayukiishikawa.com/" />
-<meta property="og:image" content="https://ax-lab.masayukiishikawa.com/assets/og.jpg" />
+<meta property="og:image" content="https://ax-lab.masayukiishikawa.com/assets/og-2027.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230E0E10'/%3E%3Crect x='11' y='6' width='6' height='20' fill='%23E8FF3A'/%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
-<!-- 和文組版の基本CSS → ブランド／レイアウトCSS の順で読む -->
-<link rel="stylesheet" href="wabun-typography.css?v=6" />
-<link rel="stylesheet" href="styles.css?v=6" />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Readex+Pro:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="colors.css?v=16" />
+<link rel="stylesheet" href="tokens.css?v=16" />
+<link rel="stylesheet" href="components.css?v=16" />
+<link rel="stylesheet" href="site.css?v=16" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "EventSeries",
-  "name": "SENTAN AX LAB（豊田市AX勉強会）",
+  "name": "SENTAN AXラボ（豊田市AX勉強会）",
   "alternateName": ["豊田市AX勉強会", "SENTAN AX LAB"],
-  "description": "愛知県豊田市「ものづくり創造拠点SENTAN」で月1回開催する生成AI勉強会。AIで自分・組織・地域を変えていく人が集まる、学びと実験のコミュニティ。エンジニアも非エンジニアも歓迎、参加費無料。",
+  "description": "豊田で生成AIを使って、自分の仕事やまちに役立つものを作るコミュニティ「SENTAN AXラボ」（豊田市AX勉強会）。エンジニアではない人も、Webサイトや業務ツールを作っています。2027年1月14日は、豊田市 生成AI新年会を開きます。",
   "url": "https://ax-lab.masayukiishikawa.com/",
   "sameAs": ["https://masayukiishikawa.com/toyota-ax-benkyokai/"],
   "location": {
     "@type": "Place",
-    "name": "ものづくり創造拠点SENTAN",
+    "name": "愛知県豊田市",
     "address": { "@type": "PostalAddress", "addressLocality": "豊田市", "addressRegion": "愛知県", "addressCountry": "JP" }
   },
   "organizer": { "@type": "Person", "name": "石川真之", "@id": "https://masayukiishikawa.com/#person", "url": "https://masayukiishikawa.com/" },
   "isAccessibleForFree": true,
-  "inLanguage": "ja",
-  "subEvent": {
-    "@type": "Event",
-    "name": "SENTAN AX LAB（豊田市AX勉強会）vol.04",
-    "startDate": "2026-10-13T18:00:00+09:00",
-    "endDate": "2026-10-13T20:00:00+09:00",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-      "@type": "Place",
-      "name": "ものづくり創造拠点SENTAN",
-      "address": { "@type": "PostalAddress", "addressLocality": "豊田市", "addressRegion": "愛知県", "addressCountry": "JP" }
-    },
-    "organizer": { "@type": "Person", "name": "石川真之", "@id": "https://masayukiishikawa.com/#person" },
-    "isAccessibleForFree": true,
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY", "url": "https://ax-lab.masayukiishikawa.com/" }
-  }
+  "inLanguage": "ja"
 }
 </script>
 </head>
-<body>
+<body class="type-base" data-tone="vivid">
+<a class="skip c-btn c-btn--m c-btn--primary" href="#main">本文へ移動</a>
 
-<!-- ============ ヘッダー／目次 ============ -->
-<header class="site-head">
-  <a class="brandmark" href="#top"><span class="brandmark__dot"></span>SENTAN AX LAB</a>
-  <nav class="nav">
-    <a href="#why">思想</a>
-    <a href="#learn">学び合い</a>
-    <a href="#archive">アーカイブ</a>
-    <a href="#join" class="nav__cta">参加する</a>
+<header class="c-header c-header--sticky">
+  <a class="c-header__logo" href="#top">SENTAN AX LAB</a>
+  <nav class="c-nav" aria-label="ページ内の目次">
+    <a href="#aim">めざすこと</a>
+    <a href="#todo">活動内容</a>
+    <a href="#who">一緒にやりたい人</a>
+    <a href="#log">これまで</a>
+    <a class="c-btn c-btn--s c-btn--primary" href="events/2027-01-14/">1/14 新年会</a>
   </nav>
 </header>
 
-<!-- ============ ヒーロー ============ -->
-<header class="hero" id="top">
-  <div class="hero__bg">
-    <img src="assets/images/hero-v2.webp" srcset="assets/images/hero-v2-1000.webp 1000w, assets/images/hero-v2.webp 2000w" sizes="100vw" width="2000" height="857" alt="" aria-hidden="true" fetchpriority="high" />
-  </div>
-  <div class="hero__ghost" aria-hidden="true">AX</div>
-  <div class="wrap hero__inner">
-    <p class="hero__formula">AI × Transformation = AX<span class="cursor"></span></p>
-    <h1 class="hero__title">
-      <span class="row">豊田を、<span class="accent">AI</span>で</span>
-      <span class="row">もっと、面白く。</span>
-    </h1>
-    <div class="hero__micro">
-      <span class="hero__micro-strong">AIではなく、<span class="lime">AX</span>。</span>
-      <span class="hero__micro-sub">Artificial Intelligence × Transformation</span>
-    </div>
-    <p class="lead hero__sub lead--sub">
-      AIを学ぶ場ではありません。AIで、自分と組織と地域を変えていく人が、月に一度ここに集まる。学びと、実験の場です。
-    </p>
-    <div class="hero__state"><b>vol.04 募集中</b><span>2026.10.13(火) 18:00–20:00 ＠SENTAN</span><a href="#join">→ 申し込む</a></div>
-  </div>
-</header>
+<main id="main">
 
-<!-- ============ 01 思想（WHY AX） ============ -->
-<section class="section" id="why">
-  <div class="wrap">
-    <div class="eyebrow"><span class="eyebrow__no">01</span><span class="eyebrow__label">思想</span></div>
-    <h2 class="section-title">AIを使うことが、<br />目的ではない。</h2>
-    <p class="lead measure">
-      目的は <span class="em">AX</span>——Transformation。ここで学んだことで、自分を、組織を、地域を変えていく。ツールの使い方を覚える勉強会ではなく、変化を起こすための実験室です。
-    </p>
-    <div class="diff" aria-label="AIからAXへ、目的の書き換え">
-      <div class="diff__bar"><b>purpose.md</b><span>@@ -1 +1 @@</span></div>
-      <div class="diff__body">
-        <p class="diff__line diff__line--ctx"><span class="diff__sign">&nbsp;</span><span class="diff__txt">月に一度、SENTANに集まって、</span></p>
-        <p class="diff__line diff__line--del"><span class="diff__sign">-</span><span class="diff__txt">AIを、使えるようになる。</span></p>
-        <p class="diff__line diff__line--add"><span class="diff__sign">+</span><span class="diff__txt">AIで、自分と組織と地域を変える。</span></p>
-      </div>
-    </div>
-    <div class="why__defs">
-      <div class="def def--ai">
-        <p class="def__k">AI</p>
-        <h3 class="def__t">道具に、すぎない。</h3>
-        <p class="def__d">使えること自体には、価値を置きません。速く打てる、きれいに出せる——それはスタート地点。</p>
-      </div>
-      <div class="def def--ax">
-        <p class="def__k">AX</p>
-        <h3 class="def__t">変えることが、目的。</h3>
-        <p class="def__d">自分の仕事、組織のやり方、地域の景色。手の届くところから、実際に動かす。そこまでやって、はじめてAX。</p>
-      </div>
+<!-- ヒーロー -->
+<section class="c-hero hero hero--town" id="top">
+  <div class="hero__bg"><img src="assets/images/v3/hero-works.webp" srcset="assets/images/v3/hero-works-1200.webp 1200w, assets/images/v3/hero-works.webp 1914w" sizes="(max-width: 860px) 215vw, (max-width: 1100px) 125vw, 90vw" width="1914" height="822" alt="自動車工場、研究所、駅前のカフェ、住宅、温室で、それぞれが画面に向かって仕事をしている夜の町のイラスト。奥に豊田大橋と豊田スタジアムが見える" fetchpriority="high" /></div>
+  <div class="inner hero__inner">
+    <h1 class="t-display"><span>豊田を、<b class="accent">AI</b>で</span><span>もっと、面白く。</span></h1>
+    <p class="t-lead c-hero__lead">SENTAN AXラボは、生成AIを使って、自分の仕事やまちに役立つものを作るコミュニティです。エンジニアではない人も、Webサイトや業務ツールを作っています。</p>
+    <div class="c-hero__actions">
+      <a class="c-btn c-btn--l c-btn--primary" href="events/2027-01-14/">1/14 生成AI新年会</a>
+      <a class="c-btn c-btn--l c-btn--secondary" href="#todo">活動内容を見る</a>
     </div>
   </div>
 </section>
 
-<!-- ============ 02 学び合い ============ -->
-<section class="section" id="learn">
-  <div class="wrap">
-    <div class="eyebrow"><span class="eyebrow__no">02</span><span class="eyebrow__label">学び合い</span></div>
-    <h2 class="section-title">コードを書く人も、<br />書かない人も。</h2>
-    <p class="lead measure lead--sub">
-      エンジニアと、非エンジニアが、同じ机で学び合う。ナレッジは隠さない。持ち寄って、共有する。それがこの場のルールです。
-    </p>
-    <div class="learn__grid">
-      <div class="learn__col">
-        <img class="learn__icon" src="assets/images/icons/prompt.webp" width="320" height="320" alt="" loading="lazy" />
-        <p class="learn__role">01</p>
-        <h3 class="learn__t">コードを書ける、<br />あなたへ。</h3>
-        <p class="learn__d">非エンジニアの発想と現場の困りごとが、あなたの技術に新しい使い道をくれます。「作れる」を、「変えた」に変える仲間がここにいます。</p>
-      </div>
-      <div class="learn__col learn__col--accent">
-        <img class="learn__icon" src="assets/images/icons/pencil-bubble.webp" width="320" height="320" alt="" loading="lazy" />
-        <p class="learn__role">02</p>
-        <h3 class="learn__t">コードを書かない、<br />あなたへ。</h3>
-        <p class="learn__d">いまは初心者でも大丈夫。必要なのは「何かを変えたい」という思いだけ。AIは、その思いと現場をつなぐ道具として、ここで一緒に覚えます。</p>
-      </div>
+<!-- めざすこと -->
+<section class="c-section" id="aim">
+  <div class="inner">
+    <div class="c-section__head">
+      <p class="state">めざすこと</p>
+      <h2><span class="nw">AIを使いこなす人を、</span><span class="nw">豊田に増やしたい。</span></h2>
+      <p class="t-lead">AXラボの勉強会では、毎回その場で手を動かします。自分の仕事やまちで使うものを、自分で作れる人を増やすためです。</p>
     </div>
-    <p class="learn__bridge">教える／教わるの線は、引きません。</p>
-  </div>
-</section>
-
-<!-- ============ 03 どんな回か（3つのこと：算用数字） ============ -->
-<section class="section" id="sessions">
-  <div class="wrap">
-    <div class="eyebrow"><span class="eyebrow__no">03</span><span class="eyebrow__label">どんな回か</span></div>
-    <h2 class="section-title">ここで起きる、3つのこと。</h2>
-    <div class="things">
-      <div class="thing">
-        <img class="thing__icon" src="assets/images/icons/learn-together.webp" width="320" height="320" alt="" loading="lazy" />
-        <p class="thing__no">01</p>
-        <h3 class="thing__t">学び合いの空間。</h3>
-        <p class="thing__d">エンジニア・非エンジニア関係なく、みんなで学び合う。やってみたこと、つまずいたこと、見つけたこと。ナレッジは全部シェアする。</p>
-      </div>
-      <div class="thing">
-        <img class="thing__icon" src="assets/images/icons/transform.webp" width="320" height="320" alt="" loading="lazy" />
-        <p class="thing__no">02</p>
-        <h3 class="thing__t">目的は、AX。</h3>
-        <p class="thing__d">AIを使えることがゴールではありません。ここで学んだことを、自分・組織・地域の変化に還していく。使うから、変えるへ。</p>
-      </div>
-      <div class="thing">
-        <img class="thing__icon" src="assets/images/icons/spark-cursor.webp" width="320" height="320" alt="" loading="lazy" />
-        <p class="thing__no">03</p>
-        <h3 class="thing__t">必要なのは、思いとAI。</h3>
-        <p class="thing__d">いまは初心者でも大丈夫。必要なのは「変えたい」という思いと、その思いへの初期投資。あとは、手を動かすだけ。</p>
-      </div>
+    <div class="diff">
+      <p class="ctx" data-sign=" "><span>月に一度、豊田で集まって、</span></p>
+      <p class="del" data-sign="-"><span>AIの使い方を覚えて帰る。</span></p>
+      <p class="add" data-sign="+"><span>使うものを作って、仕事やまちを変えていく。</span></p>
     </div>
-  </div>
-</section>
-
-<!-- ============ 04 アーカイブ（git log 風・継続の証） ============ -->
-<section class="section archive" id="archive">
-  <div class="archive__bg" aria-hidden="true"><img src="assets/images/band-contour.webp" width="1600" height="533" alt="" loading="lazy" /></div>
-  <div class="wrap">
-    <div class="eyebrow"><span class="eyebrow__no">04</span><span class="eyebrow__label">アーカイブ</span></div>
-    <h2 class="section-title">続けるほど、<br />たまっていく。</h2>
-    <p class="lead measure lead--sub">
-      毎回、誰かが何かを作る。その記録を、ここに残していきます。回を重ねるほど、ここがコミュニティの資産になる。
-    </p>
-    <div class="log">
-      <article class="log__entry">
-        <div class="log__node"></div>
-        <div class="log__body">
-          <p class="log__meta"><span class="log__no">vol.01</span><span class="log__hash">a1b2c3d</span><span>2026.06.10 WED</span><span>ものづくり創造拠点 SENTAN</span></p>
-          <h3 class="log__t">はじまりの回——AIではなく、AXへ。</h3>
-          <p class="log__d">約15名が参加。まず全員でコーディングAIの基礎を学び、後半の60分は開発体験——その場で一人ひとりが何かを作りました。生まれたのは個人用のLP、業務改善ツール、趣味を支えるアプリ。見事にバラバラで、どれも「変えたい」から始まっています。</p>
-          <div class="log__media"><img src="assets/images/event-arrival.jpg" width="1200" height="675" alt="vol.01 の様子" loading="lazy" /></div>
-          <p class="log__link"><a href="https://note.com/yawaraishi/n/n40cc7c7c6687" target="_blank" rel="noopener">→ 当日のレポート記事を読む（note）</a></p>
-          <div class="log__tags"><span class="tag">初回</span><span class="tag">コーディングAI</span><span class="tag">開発体験</span></div>
-        </div>
-      </article>
-      <article class="log__entry">
-        <div class="log__node"></div>
-        <div class="log__body">
-          <p class="log__meta"><span class="log__no">vol.02</span><span class="log__hash">b4e5f6a</span><span>2026.07.16 THU</span><span>ものづくり創造拠点 SENTAN</span></p>
-          <h3 class="log__t">「作れた」の、その先へ。</h3>
-          <p class="log__d">前回の参加者が、この1ヶ月の成果を発表。自社の課題を解決する業務アプリ、趣味と仕事をつなぐアプリ——「作れた」が「使っている」に変わりはじめました。後半の開発体験ではOCR×ローカルLLMに挑む人も現れ、誰かの挑戦が周りに火をつける、寺子屋のような回になりました。</p>
-          <p class="log__link"><a href="https://note.com/yawaraishi/n/n063875b5245b" target="_blank" rel="noopener">→ 当日のレポート記事を読む（note）</a></p>
-          <div class="log__tags"><span class="tag">成果発表</span><span class="tag">開発体験</span><span class="tag">ローカルLLM</span></div>
-        </div>
-      </article>
-      <article class="log__entry">
-        <div class="log__node"></div>
-        <div class="log__body">
-          <p class="log__meta"><span class="log__no">vol.03</span><span class="log__hash">c7d8e9f</span><span>2026.08.20 THU</span><span>ものづくり創造拠点 SENTAN</span></p>
-          <h3 class="log__t">3回目。「使う」が、日常になってきた。</h3>
-          <p class="log__d">夏の第3回。前回までの参加者が持ち寄った成果と、新しく加わった顔ぶれ。コーディングAIの基礎から60分の開発体験まで、いつもの流れで、それぞれが自分の「変えたい」に手を動かしました。</p>
-          <div class="log__tags"><span class="tag">成果発表</span><span class="tag">開発体験</span></div>
-        </div>
-      </article>
-      <article class="log__entry log__entry--open">
-        <div class="log__node log__node--open"></div>
-        <div class="log__body">
-          <p class="log__meta"><span class="log__no">vol.04</span><span class="log__hash">募集中</span><span>2026.10.13 TUE 18:00–20:00</span><span>ものづくり創造拠点 SENTAN</span></p>
-          <h3 class="log__t">次は、あなたも何か作りませんか。</h3>
-          <p class="log__d">コーディングAIの基礎から、60分の開発体験まで。初めての方も、コードを書かない方も歓迎です。見学だけでも、どうぞ。</p>
-          <div class="log__tags"><span class="tag">募集中</span><span class="tag">見学可</span><span class="tag">参加無料</span></div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 05 必要なもの（ターミナル） ============ -->
-<section class="section" id="reqs">
-  <div class="wrap">
-    <div class="eyebrow"><span class="eyebrow__no">05</span><span class="eyebrow__label">必要なもの</span></div>
-    <h2 class="section-title">持ち物は、2つだけ。</h2>
-    <p class="lead measure lead--sub">いちばん大事な「変えたい思い」は、当日持ってくれば大丈夫。事前にそろえるのは、この2つです。</p>
-    <div class="term">
-      <div class="term__bar">
-        <span class="term__dot"></span><span class="term__dot"></span><span class="term__dot term__dot--g"></span>
-        <span class="term__title">~/sentan-ax-lab — 参加の準備</span>
-      </div>
-      <div class="term__body">
-        <p class="term__line"><span class="term__cmd">check requirements</span></p>
-        <p class="term__line"><span class="term__ok">✓</span><span class="term__key term__jp">あなたのPC</span><span class="term__val term__jp">ネットにつながるノートPC 1台</span></p>
-        <p class="term__line"><span class="term__ok">✓</span><span class="term__key term__jp">AIの有料アカウント</span><span class="term__val">claude / chatgpt / gemini <span class="term__jp">（いずれか1つ・推奨は2つ）</span></span></p>
-        <p class="term__line"><span class="term__comment term__jp"># あと1つ、いちばん大事なもの</span></p>
-        <p class="term__line"><span class="term__req term__jp">「変えたい」という思い</span><span class="term__comment term__jp"># これだけは当日持参でOK</span></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 06 参加する ============ -->
-<section class="section join" id="join">
-  <div class="wrap">
-    <div class="eyebrow"><span class="eyebrow__no">06</span><span class="eyebrow__label">参加する</span></div>
-    <h2 class="section-title">次の回で、会いましょう。</h2>
-    <p class="lead measure">見学だけでも歓迎します。参加費は、無料です。</p>
-    <div class="join__box">
-      <dl class="join__facts">
-        <div class="join__fact"><dt class="join__fk">date</dt><dd class="join__fv join__fv--date">2026.10.13 <span class="nowrap">TUE 18:00–20:00</span><small>次回 vol.04。以降も月1回、続けます。</small></dd></div>
-        <div class="join__fact"><dt class="join__fk">place</dt><dd class="join__fv">ものづくり創造拠点 SENTAN（愛知県豊田市）</dd></div>
-        <div class="join__fact"><dt class="join__fk">fee</dt><dd class="join__fv">無料（見学だけでもOK）</dd></div>
-        <div class="join__fact"><dt class="join__fk">who</dt><dd class="join__fv">コードの有無は問いません。豊田で、何かを始めたい人。</dd></div>
-      </dl>
-      <div class="join__actions">
-        <a class="btn btn--primary" href="https://forms.gle/8t5jSN77sKGBVAdP7" target="_blank" rel="noopener"><span>vol.04 に申し込む・見学する</span></a>
-        <p class="join__note">Googleフォームで受付中（所要1分）。見学だけ・質問だけでも歓迎です。</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ フッター（ステータスバー） ============ -->
-<footer class="foot">
-  <div class="foot__bg" aria-hidden="true"><img src="assets/images/band-contour.webp" width="1600" height="533" alt="" loading="lazy" /></div>
-  <div class="wrap">
-    <div class="foot__top">
+    <div class="aims">
       <div>
-        <p class="foot__brand">SENTAN <span>AX</span> LAB</p>
-        <p class="foot__tag">豊田発。AIで変わる人の、学びと実験のコミュニティ。</p>
+        <h3 class="t-h4">AXアーキテクトを増やす</h3>
+        <p>AIを使って、会社やまちの仕事のやり方を組み立て直せる人を「AXアーキテクト」と呼んでいます。そういう人が、豊田のあちこちにいるようにしたいです。</p>
       </div>
-      <div class="foot__meta">
-        <span>主催：<b>石川 真之</b></span>
-        <span>協力：一般社団法人ものづくりアベンジャーズ（村本 梓）</span>
-        <span>拠点：ものづくり創造拠点 SENTAN（愛知県豊田市）</span>
-        <span>通称：豊田市AX勉強会（<a href="https://masayukiishikawa.com/toyota-ax-benkyokai/">紹介ページ</a>）</span>
+      <div>
+        <h3 class="t-h4">自分たちでも作って、公開する</h3>
+        <p>会社や地域の困りごとを解決するアプリやツールを、自分たちで作ります。できたものはWebサイトに載せるので、誰でも見られます。</p>
       </div>
     </div>
   </div>
-  <div class="statusbar">
-    <span class="statusbar__seg statusbar__seg--accent">▮ SENTAN AX LAB</span>
-    <span class="statusbar__seg">⎇ main</span>
-    <span class="statusbar__seg"><span class="dotg"></span>活動中</span>
-    <span class="statusbar__spacer"></span>
-    <span class="statusbar__seg">豊田 / SENTAN</span>
-    <span class="statusbar__seg">updated 2026.09.23</span>
-    <span class="statusbar__seg">© 2026</span>
+</section>
+
+<!-- やること -->
+<section class="c-section c-section--surface" id="todo">
+  <div class="inner">
+    <div class="c-section__head">
+      <p class="state">活動内容</p>
+      <h2><span class="nw">月に一度集まって、</span><span class="nw">手を動かします。</span></h2>
+    </div>
+    <div class="c-cards todo">
+      <div class="c-card">
+        <img src="assets/images/v3/study.webp" width="400" height="400" alt="" loading="lazy" />
+        <div class="c-card__body"><p class="when">月1回</p><h3>AI勉強会</h3><p>最近AIでやってみたことを話して、その場でも何か作ります。</p></div>
+      </div>
+      <div class="c-card">
+        <img src="assets/images/v3/hackathon.webp" width="400" height="400" alt="" loading="lazy" />
+        <div class="c-card__body"><p class="when">半日</p><h3>軽いハッカソン</h3><p>半日で何か作って、最後に見せ合います。いちばん面白かった人が優勝です。</p></div>
+      </div>
+      <div class="c-card">
+        <img src="assets/images/v3/slack.webp" width="400" height="400" alt="" loading="lazy" />
+        <div class="c-card__body"><p class="when">いつでも</p><h3>メンバーのSlack</h3><p>新しいAIの情報や、使ってみた感想を気軽に書き込む場所です。</p></div>
+      </div>
+      <div class="c-card">
+        <img src="assets/images/v3/event.webp" width="400" height="400" alt="" loading="lazy" />
+        <div class="c-card__body"><p class="when">事例がたまったら</p><h3>広く呼ぶイベント</h3><p>作ったものが増えてきたら、メンバー以外の人にも声をかけて、見に来てもらいます。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 一緒にやりたい人 -->
+<section class="c-section" id="who">
+  <div class="inner who">
+    <div class="c-section__head">
+      <p class="state">一緒にやりたい人</p>
+      <h2><span class="nw">AIで何か作りたい人と、</span><span class="nw">続けていきたい。</span></h2>
+      <p>会費はかかりません。手を動かして、やってみたことを仲間に話してくれる人を待っています。</p>
+    </div>
+    <ul>
+      <li><h3 class="t-h4">自分でもAIを使う</h3><p>コードを書けなくても大丈夫です。これまで来てくれた人も、多くはエンジニアではありません。</p></li>
+      <li><h3 class="t-h4">試したことを話してくれる</h3><p>うまくいかなかった話も聞きたいです。同じところで困っている人が、きっといます。</p></li>
+      <li><h3 class="t-h4">豊田に思いがある</h3><p>自分の会社のことでも、住んでいる地域のことでも。「ここを変えたい」があれば、ぜひ聞かせてください。</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- これまで -->
+<section class="c-section c-section--surface" id="log">
+  <div class="inner">
+    <div class="c-section__head">
+      <p class="state">これまで</p>
+      <h2><span class="nw">2026年は、</span><span class="nw">4回集まりました。</span></h2>
+    </div>
+    <div class="log">
+      <article>
+        <p class="log__meta"><b>vol.01</b>2026.06.10</p>
+        <h3>初回から、全員が何かを作って帰った</h3>
+        <p>約15名が参加。コーディングAIの基礎を学んでから、60分でそれぞれ好きなものを作りました。自分のWebサイト、仕事を楽にするツール、趣味のアプリと、見事にばらばらでした。</p>
+        <a class="c-link" href="https://note.com/yawaraishi/n/n40cc7c7c6687" target="_blank" rel="noopener">vol.01のレポートを読む（note）</a>
+      </article>
+      <article>
+        <p class="log__meta"><b>vol.02</b>2026.07.16</p>
+        <h3>1か月後、作ったものを見せに来てくれた</h3>
+        <p>約13名が参加。前回来てくれた人が、自社の困りごとを解決する業務アプリなどを発表しました。もう仕事で使い始めている人もいました。</p>
+        <a class="c-link" href="https://note.com/yawaraishi/n/n063875b5245b" target="_blank" rel="noopener">vol.02のレポートを読む（note）</a>
+      </article>
+      <article>
+        <p class="log__meta"><b>vol.03</b>2026.08.20</p>
+        <h3>3回目は、初めての人も加わった</h3>
+        <p>これまでの参加者が作ったものを持ち寄り、初めての人と一緒に、それぞれ作りたいものを進めました。</p>
+      </article>
+      <article>
+        <p class="log__meta"><b>vol.04</b>2026.10.13</p>
+        <h3>自分の会社のことを、AIに教えた</h3>
+        <p>会社の情報を1つのフォルダにまとめて、Claude Codeに読ませる説明書を作りました。2時間でここまで進みました。</p>
+        <a class="c-link" href="https://note.com/yawaraishi/n/n46787ab198a3" target="_blank" rel="noopener">vol.04のレポートを読む（note）</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 次の集まり -->
+<section class="c-section" id="next">
+  <div class="inner next">
+    <img class="next__img" src="assets/images/v3/party-card.webp" width="900" height="675" alt="" loading="lazy" />
+    <div>
+      <p class="state">次の集まり</p>
+      <h2><span class="nw">1月14日は、</span><span class="nw">生成AI新年会。</span></h2>
+      <p>豊田で生成AIを使っている人で集まって、にぎやかに2027年を始めます。</p>
+      <p>1月14日（木）18時から、なんつな桜町コラボ。参加費は無料です。</p>
+      <a class="c-btn c-btn--l c-btn--primary" href="events/2027-01-14/">新年会のページを見る</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="townband" aria-hidden="true"><img src="assets/images/v3/town.webp" width="2172" height="414" alt="" loading="lazy" /></div>
+<footer class="c-footer">
+  <div class="inner c-footer__grid">
+    <div>
+      <p class="c-footer__brand">SENTAN AX LAB</p>
+      <p>豊田市AX勉強会としても活動しています。<a class="c-link" href="https://masayukiishikawa.com/toyota-ax-benkyokai/">勉強会の紹介ページ</a></p>
+    </div>
+    <ul>
+      <li>主催：石川 真之</li>
+      <li>協力：一般社団法人ものづくりアベンジャーズ（村本 梓）</li>
+      <li>活動場所：愛知県豊田市</li>
+    </ul>
   </div>
 </footer>
 

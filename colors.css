@@ -1,0 +1,57 @@
+@charset "UTF-8";
+/* ============================================================
+   色 — SENTAN AX LAB（鮮やか系・墨地 × 蛍光ライム）
+   変数名と役割はデザインシステム（japanese-lp/design）に合わせている。
+   蛍光ライム #E8FF3A と墨 #0E0E10 はこのコミュニティのシンボルカラーなので、
+   メインカラーの値だけ基準の「黄」から置き換えた。
+   有彩色はライムの1色だけ。大きな面には使わず、文字・ボタン・灯りに使う。
+   ============================================================ */
+:root {
+  /* 地と文字 */
+  --paper: #0E0E10;
+  --surface: #16171B;
+  --paper-deep: #08080A;
+  --tint: #16171B;
+  --ink: #F2EFE6;
+  --ink-2: #C2BFB6;
+  --ink-3: #97958E;
+
+  /* グレー（墨地なので 100 が暗い側） */
+  --gray-100: #1E1F24;
+  --gray-200: #2A2B31;
+  --gray-300: #3D3E45;
+  --gray-500: #97958E;
+
+  /* メインカラー */
+  --main-50: #1B1D12;
+  --main-100: #2A2E14;
+  --main-200: #59631B;
+  --main-500: #E8FF3A;
+  --main-700: #C9E020;
+  --main-900: #F3FF9B;
+  --main-text: #E8FF3A;
+  --on-main-500: #0E0E10;
+
+  /* 行動とリンク */
+  --action: #E8FF3A;
+  --action-hover: #C9E020;
+  --on-action: #0E0E10;
+  --secondary: #1E1F24;
+  --secondary-hover: #2A2B31;
+  --link: #E8FF3A;
+  --link-hover: #F3FF9B;
+  --focus: #E8FF3A;
+  --mark: #59631B;
+
+  /* カードと濃い面 */
+  --card: #16171B;
+  --card-tint: #16171B;
+  --card-strong: #2A2B31;
+  --dark: #08080A;
+  --on-dark: #F2EFE6;
+  --on-dark-2: #C2BFB6;
+  --on-dark-3: #97958E;
+  --link-on-dark: #E8FF3A;
+  --grad-from: #16171B;
+  --grad-to: #16171B;
+}

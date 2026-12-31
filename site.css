@@ -1,0 +1,169 @@
+@charset "UTF-8";
+/* ============================================================
+   SENTAN AX LAB — サイト固有のレイアウト
+   読み込み順：colors.css → tokens.css → components.css → site.css
+   余白・文字サイズ・角丸は tokens.css の変数だけを使う。
+   区切りは線ではなく余白と面で作る。線は「これまで」の時系列だけ。
+   等幅書体は diff と日付だけに使う。
+   ============================================================ */
+:root { --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--paper); scroll-behavior: smooth; scroll-padding-top: 71px; }
+body { margin: 0; background: var(--paper); color: var(--ink); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; height: auto; }
+p, dl, dd, ol, ul { margin: 0; }
+::selection { background: var(--main-500); color: var(--on-main-500); }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.accent { color: var(--main-text); }
+.nw { display: inline-block; }           /* 見出しの折り返しを文節で止める */
+.inner { max-width: var(--width-content); margin-inline: auto; }
+.skip { position: absolute; left: var(--sp-4); top: -80px; z-index: 60; }
+.skip:focus { top: var(--sp-4); }
+
+/* ---------- ヘッダー ---------- */
+.c-header__logo { display: flex; align-items: center; gap: var(--sp-3); white-space: nowrap; }
+.c-header__logo::before { content: ""; width: 9px; height: 18px; background: var(--main-500); }
+
+/* ---------- ヒーロー ---------- */
+.hero.c-hero { background: var(--paper); min-height: min(860px, calc(100svh - 72px)); display: grid; align-items: center; }
+.hero > .hero__bg { position: absolute; inset: 0; z-index: 0; }
+.hero__bg img { width: 100%; height: 100%; object-fit: cover; object-position: 100% 50%; }
+.hero__bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--paper) 18%, transparent 62%), linear-gradient(0deg, var(--paper) 0%, transparent 22%); }
+.hero__inner { width: 100%; }
+/* ヒーローの1行だけは、これまでのサイトの大きさを引き継ぐ（基準の display より大きい） */
+.hero .t-display { font-size: clamp(2.75rem, 1.2rem + 6.4vw, 6.5rem); font-weight: 900; line-height: 1.15; letter-spacing: -.02em; margin: 0 0 var(--sp-6); max-width: none; }
+.hero .t-display span { display: block; }
+.hero .t-display .accent { display: inline; }
+.hero .c-hero__lead { color: var(--ink); max-width: 27em; }
+
+/* ---------- セクション見出し ---------- */
+.c-section .state { font-size: var(--fs-sm); font-weight: 700; color: var(--main-text); margin: 0; }
+.type-base .t-h4 { font-size: var(--fs-h4); line-height: var(--lh-h4); }
+.c-section__head .t-lead { max-width: 36em; }
+
+/* ---------- ねらい ---------- */
+.diff { background: var(--paper-deep); border-radius: var(--radius-md); padding: var(--sp-5) 0; font-weight: 700; }
+.diff p { display: grid; grid-template-columns: 56px minmax(0, 1fr); padding: var(--sp-3) var(--sp-5) var(--sp-3) 0; font-size: var(--fs-h4); line-height: var(--lh-h4); }
+.diff p::before { content: attr(data-sign); font-family: var(--font-mono); text-align: center; }
+.diff .ctx { font-size: var(--fs-body); font-weight: 400; color: var(--ink-2); }
+.diff .del { color: var(--ink-3); }
+.diff .del span { text-decoration: line-through; text-decoration-thickness: 2px; }
+.diff .add { background: var(--main-100); }
+.diff .add::before { color: var(--main-text); }
+.aims { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-8); margin-top: var(--sp-8); }
+.aims h3 { margin-bottom: var(--sp-4); }
+.aims p { color: var(--ink-2); max-width: 28em; }
+
+/* ---------- やること ---------- */
+.todo { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.todo .c-card { background: var(--paper); box-shadow: none; flex-direction: row; align-items: center; padding: var(--sp-5); gap: var(--sp-5); }
+.todo img { flex: none; width: clamp(104px, 13vw, 184px); mix-blend-mode: lighten; }
+.todo .c-card__body { padding: 0; }
+.todo .c-card h3 { font-size: var(--fs-h4); line-height: var(--lh-h4); }
+.todo .when { font-size: var(--fs-sm); font-weight: 700; color: var(--main-text); }
+
+/* ---------- 一緒にやりたい人 ---------- */
+.who { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--sp-8); align-items: start; }
+.who ul { list-style: none; padding: 0; display: grid; gap: var(--sp-7); }
+.who li h3 { margin-bottom: var(--sp-2); }
+.who li p { color: var(--ink-2); max-width: 32em; }
+
+/* ---------- これまで ---------- */
+.log { display: grid; gap: var(--sp-8); max-width: 800px; }
+.log article { position: relative; padding-left: var(--sp-7); }
+.log article::before { content: ""; position: absolute; left: 0; top: 6px; width: 14px; height: 14px; background: var(--main-500); }
+.log article:not(:last-child)::after { content: ""; position: absolute; left: 6px; top: 28px; bottom: calc(var(--sp-8) * -1); width: 2px; background: var(--gray-200); }
+.log__meta { font-family: var(--font-mono); font-size: var(--fs-sm); letter-spacing: 0; color: var(--ink-3); margin-bottom: var(--sp-2); }
+.log__meta b { color: var(--main-text); margin-right: var(--sp-3); }
+.log h3 { font-size: var(--fs-h4); line-height: var(--lh-h4); margin-bottom: var(--sp-3); }
+.log p:not(.log__meta) { color: var(--ink-2); max-width: var(--measure); }
+.log .c-link { display: inline-block; margin-top: var(--sp-3); }
+
+/* ---------- 次の集まり（トップから各回のページへ） ---------- */
+.next { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--sp-8); align-items: center; }
+.next__img { width: 100%; border-radius: var(--radius-lg); }
+.next h2 { margin: var(--sp-2) 0 var(--sp-5); }
+.next p:not(.state) { color: var(--ink-2); margin-bottom: var(--sp-4); }
+.next .c-btn { margin-top: var(--sp-4); }
+
+/* ---------- 各回のページ ---------- */
+.hero--event.c-hero { min-height: min(720px, calc(100svh - 72px)); }
+.hero--event .t-display { font-size: clamp(2.125rem, 1rem + 4.6vw, 4.5rem); margin: var(--sp-5) 0; }
+.hero__date { font-size: var(--fs-h4); font-weight: 700; color: var(--main-text); margin-bottom: var(--sp-4); }
+.hero__date .nw { margin-left: 1em; }
+.position { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--sp-8); align-items: start; }
+.position__text { display: grid; gap: var(--sp-5); }
+.steps { list-style: none; padding: 0; display: grid; gap: var(--sp-2); }
+.steps li { padding: var(--sp-5); border-radius: var(--radius-md); background: var(--paper); }
+.steps .when { font-size: var(--fs-sm); font-weight: 700; color: var(--ink-3); }
+.steps h3 { font-size: var(--fs-h4); line-height: var(--lh-h4); margin: var(--sp-1) 0; }
+.steps li > p:last-child { color: var(--ink-2); }
+.steps .is-now { background: var(--main-100); }
+.steps .is-now .when { color: var(--main-text); }
+
+
+/* ---------- 参加のしかた ---------- */
+.join { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--sp-8); align-items: start; }
+.join__date { font-size: var(--fs-h2); font-weight: 700; line-height: 1.4; color: var(--main-text); margin-bottom: var(--sp-5); }
+.join dl { display: grid; gap: var(--sp-4); }
+.join dl div { display: grid; grid-template-columns: 5em minmax(0, 1fr); gap: var(--sp-4); }
+.join dt { color: var(--ink-3); }
+.join__how { display: grid; gap: var(--sp-4); color: var(--ink-2); }
+.join__how strong { color: var(--ink); }
+
+/* ---------- 町の帯とフッター ---------- */
+.townband { position: relative; background: var(--dark); }
+.townband::before { content: ""; position: absolute; inset: 0 0 auto; height: 40%; background: linear-gradient(180deg, var(--paper), transparent); }
+.townband img { width: 100%; height: max(180px, 19vw); object-fit: cover; object-position: 50% 100%; }
+.c-footer__grid { grid-template-columns: minmax(0, 1fr) auto; }
+.c-footer p { font-size: var(--fs-sm); }
+.c-footer .c-link { color: var(--link-on-dark); text-decoration: underline; }
+
+/* 絵の暗い地をページの地色に合わせ、継ぎ目を消す */
+.hero__bg { background: var(--paper); }
+.hero__bg img, .townband img { mix-blend-mode: lighten; }
+
+/* トップの絵：広い画面では右下に寄せ、見出しに重ねない。1100px以下では見出しの下に敷く */
+@media (min-width: 1101px) {
+  .hero--town .t-display { font-size: clamp(4rem, 1rem + 4.6vw, 5.75rem); }
+  .hero--town .c-hero__lead { max-width: 24em; }
+  .hero--town .hero__bg img {
+    position: absolute; right: 0; bottom: 0; width: auto; max-width: none; height: min(68%, 34.5vw);
+  }
+  .hero--town .hero__bg::after { background: linear-gradient(0deg, var(--paper) 0%, transparent 12%); }
+}
+/* 新年会の絵：広い画面では右下に寄せ、見出しに人が重ならないようにする */
+@media (min-width: 1101px) {
+  .hero--party .hero__bg img {
+    position: absolute; right: 0; bottom: 0; width: auto; max-width: none; height: min(82%, 37.5vw);
+    -webkit-mask-image: linear-gradient(180deg, transparent, #000 22%); mask-image: linear-gradient(180deg, transparent, #000 22%);
+  }
+  .hero--party .hero__bg::after { background: linear-gradient(0deg, var(--paper) 0%, transparent 10%); }
+  .hero--party .c-hero__lead { max-width: 19em; }
+  .hero--party .hero__date .nw { display: block; margin-left: 0; }
+}
+@media (min-width: 861px) and (max-width: 1100px) {
+  .hero--town.c-hero, .hero--party.c-hero { min-height: 0; padding-bottom: 50vw; }
+  .hero--town > .hero__bg, .hero--party > .hero__bg { top: auto; height: 54vw; }
+  .hero--town .hero__bg::after, .hero--party .hero__bg::after { background: linear-gradient(0deg, var(--paper) 0%, transparent 12%); }
+}
+
+@media (max-width: 860px) {
+  html { scroll-padding-top: 59px; }
+  .hero.c-hero { min-height: 0; padding: var(--sp-8) var(--gutter) 78vw; }
+  .hero > .hero__bg { top: auto; height: 92vw; }
+  .hero__bg::after { background: linear-gradient(180deg, var(--paper) 0%, transparent 34%); }
+  .aims, .who, .join, .next, .position { grid-template-columns: minmax(0, 1fr); gap: var(--sp-7); }
+  .hero__date .nw { display: block; margin-left: 0; }
+  .todo { grid-template-columns: minmax(0, 1fr); gap: var(--sp-4); }
+  .diff p { grid-template-columns: 40px minmax(0, 1fr); padding-right: var(--sp-4); }
+  .log article { padding-left: var(--sp-6); }
+  .c-footer__grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 860px) { .hero--party .hero__bg img { object-position: 82% 50%; } }
+@media (max-width: 480px) {
+  .todo .c-card { gap: var(--sp-4); padding: var(--sp-4); }
+  .todo img { width: 88px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
